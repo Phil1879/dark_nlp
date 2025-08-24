@@ -1,0 +1,530 @@
+<script type="text/javascript">
+
+        </script><!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Курс НЛП-Практик | Спадщина НЛП</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body class="font-sans text-gray-800">
+  <!-- Language Toggle -->
+  <div class="lang-toggle">
+    <button class="lang-button active" onclick="setLanguage('ru')">ru</button>
+    <button class="lang-button" onclick="setLanguage('uk')">ua</button>
+  </div>
+
+  <!-- Russian Content -->
+  <div id="content-ru" class="language-content">
+    <!-- Header -->
+    <header class="hero-bg text-white py-16 relative">
+      <img src="https://res2.weblium.site/res/656e15d29a2eb3000f9a162d/656f023ff0279b000f7b941b_optimized_262.webp" alt="Логотип курса НЛП" class="logo">
+      <div class="container mx-auto text-center px-4">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Курс НЛП-Практик: Наследие НЛП</h1>
+        <p class="text-lg md:text-xl mb-6">"Познай себя – познаешь мир!" Освой техники нейролингвистического программирования и измени свою жизнь.</p>
+        <div class="video-container">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/1rd-dYYKy_8?si=wolqQpFH9C2ZuCi2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <a href="mailto:shalimovruslan1989@gmail.com" class="cta-button text-white py-3 px-6 rounded-lg text-lg font-semibold">Записаться на курс</a>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="py-16 section-bg">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-8">О курсе «Наследие НЛП»</h2>
+        <p class="text-lg text-center mb-6">«Познай себя – познаешь мир!» – крылатое выражение древнегреческих мудрецов, актуальное и по сей день. НЛП – это не просто набор техник, а философия, смоделированная на основе опыта успешных людей, многие из которых – наши современники.</p>
+        <p class="text-lg text-center mb-6">Курс направлен на глубинную работу над собой: преодоление личных травм, ограничивающих убеждений, страхов и нежелательных проявлений. Вы измените мышление, мировоззрение, обретете новые навыки и ценности, а также найдете свою уникальную миссию.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+          <div class="text-center">
+            <div class="text-4xl mb-4">🧠</div>
+            <h3 class="text-xl font-semibold">Самопознание</h3>
+            <p>Работа с личными травмами и ограничивающими убеждениями.</p>
+          </div>
+          <div class="text-center">
+            <div class="text-4xl mb-4">💡</div>
+            <h3 class="text-xl font-semibold">Навыки влияния</h3>
+            <p>Овладейте техниками эффективного воздействия на других.</p>
+          </div>
+          <div class="text-center">
+            <div class="text-4xl mb-4">🤝</div>
+            <h3 class="text-xl font-semibold">Помощь людям</h3>
+            <p>Научитесь проводить психологические сессии и работать с зависимостью.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modules Section -->
+    <section class="py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-8">Модули курса</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="module-card bg-white p-6 rounded-lg shadow-lg" onclick="openModal('modal1')">
+            <img src="https://ninarkotikam.com/wp-content/uploads/2025/07/IMG_5230-768x768.jpg" alt="Иллюстрация: человек, преодолевающий внутренние барьеры в окружении света" class="module-image">
+            <h3 class="text-xl font-semibold mb-2">01. Праведный гнев – перезагрузка</h3>
+            <p>Работа с эмоциями, освобождение от барьеров, трансформация негатива в энергию.</p>
+          </div>
+          <div class="module-card bg-white p-6 rounded-lg shadow-lg" onclick="openModal('modal2')">
+            <img src="https://res2.weblium.site/res/656e15d29a2eb3000f9a162d/656f03501cb50d000fc537fa_optimized_1007.webp" alt="Иллюстрация: человек, ставящий цели с визуализацией успеха" class="module-image">
+            <h3 class="text-xl font-semibold mb-2">02. Гений цели и мастер манипуляций</h3>
+            <p>Постановка целей, распознавание и этичное использование манипуляций.</p>
+          </div>
+          <div class="module-card bg-white p-6 rounded-lg shadow-lg" onclick="openModal('modal3')">
+            <img src="https://res2.weblium.site/res/656e15d29a2eb3000f9a162d/656f1c6cc3ab9d000f3b6328_optimized_1011.webp" alt="Иллюстрация: человек, анализирующий поведение с помощью профайлинга" class="module-image">
+            <h3 class="text-xl font-semibold mb-2">03. Профайлинг и эмоциональные ловушки</h3>
+            <p>Анализ поведения, защита от манипуляций, построение здоровых отношений.</p>
+          </div>
+          <div class="module-card bg-white p-6 rounded-lg shadow-lg" onclick="openModal('modal4')">
+            <img src="https://res2.weblium.site/res/656e15d29a2eb3000f9a162d/656f21dfc3ab9d000f3b6dbd_optimized_1097.webp" alt="Иллюстрация: человек, ведущий коучинговую сессию" class="module-image">
+            <h3 class="text-xl font-semibold mb-2">04. Нейрокоучинг и гуру коммуникаций</h3>
+            <p>Навыки коучинга, эффективная коммуникация, построение доверительных связей.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Directions Section -->
+    <section class="py-16 section-bg">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-8">Направления курса</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-white p-6 rounded-lg shadow-lg">
+            <h3 class="text-xl font-semibold mb-2">Управление целями</h3>
+            <ul class="list-disc pl-5">
+              <li>Создание и осознание целей</li>
+              <li>Преодоление препятствий</li>
+              <li>Усиление состояния потока</li>
+              <li>Поиск ресурсов и визуализация</li>
+              <li>Изучение мышления успешных людей</li>
+            </ul>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-lg">
+            <h3 class="text-xl font-semibold mb-2">Взаимодействие с миром</h3>
+            <ul class="list-disc pl-5">
+              <li>Вызов доверия и понимание потребностей</li>
+              <li>Эффективная коммуникация</li>
+              <li>Управление разговорами</li>
+              <li>Алгоритмы продаж и влияние на системы</li>
+              <li>Интуитивное предвидение</li>
+            </ul>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-lg">
+            <h3 class="text-xl font-semibold mb-2">Работа над собой</h3>
+            <ul class="list-disc pl-5">
+              <li>Осознание внутренних процессов</li>
+              <li>Преодоление страхов и тревог</li>
+              <li>Управление эмоциями</li>
+              <li>Создание мотивации</li>
+              <li>Поиск личной миссии</li>
+            </ul>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-lg">
+            <h3 class="text-xl font-semibold mb-2">Боевое НЛП</h3>
+            <ul class="list-disc pl-5">
+              <li>Противостояние манипуляциям</li>
+              <li>Работа с социопатической частью личности</li>
+              <li>Руйнування цілей недоброзичливців</li>
+              <li>Розуміння архетипів та психотипів</li>
+              <li>Використання тіньової енергії</li>
+            </ul>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-lg">
+            <h3 class="text-xl font-semibold mb-2">Работа с зависимостью</h3>
+            <ul class="list-disc pl-5">
+              <li>Понимание механизмов зависимости</li>
+              <li>Создание индивидуальных планов для зависимых</li>
+              <li>Ведение групп чувств</li>
+              <li>Работа с иерархией реабилитационных центров</li>
+              <li>Смещение внимания зависимого</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-8">Стоимость и длительность</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+            <h3 class="text-xl font-semibold mb-2">Полный курс</h3>
+            <p class="text-2xl font-bold text-blue-600 mb-4">700 € <span class="line-through text-gray-500">800 €</span></p>
+            <p class="mb-4">Скидка 600 € при оплате до 01.09.2025</p>
+            <p>Полный доступ ко всем 4 модулям (4 месяца).</p>
+            <a href="mailto:shalimovruslan1989@gmail.com" class="cta-button text-white py-2 px-4 rounded-lg mt-4 inline-block">Оплатить</a>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+            <h3 class="text-xl font-semibold mb-2">Оплата по модулям</h3>
+            <p class="text-2xl font-bold text-blue-600 mb-4">200 € / модуль</p>
+            <p>Гибкая оплата за каждый модуль отдельно.</p>
+            <a href="mailto:shalimovruslan1989@gmail.com" class="cta-button text-white py-2 px-4 rounded-lg mt-4 inline-block">Оплатить</a>
+          </div>
+        </div>
+        <p class="text-center mt-6">Начало курса: 05.09.2025 в 10:00, только онлайн.</p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 section-bg">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-8">Записаться на курс</h2>
+        <p class="text-lg text-center mb-6">Свяжитесь с организатором для записи или уточнения деталей.</p>
+        <div class="text-center">
+          <p class="mb-2"><strong>Организатор:</strong> Руслан Шалимов</p>
+          <p class="mb-2"><strong>Телефон (Telegram, Viber):</strong> <a href="tel:+380936114177">+380 (93) 611-41-77</a></p>
+          <p class="mb-4"><strong>Почта:</strong> <a href="mailto:shalimovruslan1989@gmail.com">shalimovruslan1989@gmail.com</a></p>
+          <a href="mailto:shalimovruslan1989@gmail.com" class="cta-button text-white py-3 px-6 rounded-lg text-lg font-semibold">Написать организатору</a>
+        </div>
+        <form action="mailto:shalimovruslan1989@gmail.com" method="post" enctype="text/plain" class="mt-8 max-w-md mx-auto">
+          <div class="mb-4">
+            <label for="name" class="block text-sm font-medium text-gray-700">Имя</label>
+            <input type="text" id="name" name="name" class="mt-1 p-2 w-full border rounded-md">
+          </div>
+          <div class="mb-4">
+            <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+            <input type="email" id="email" name="email" class="mt-1 p-2 w-full border rounded-md">
+          </div>
+          <div class="mb-4">
+            <label for="message" class="block text-sm font-medium text-gray-700">Сообщение</label>
+            <textarea id="message" name="message" rows="4" class="mt-1 p-2 w-full border rounded-md"></textarea>
+          </div>
+          <button type="submit" class="cta-button text-white py-3 px-6 rounded-lg text-lg font-semibold w-full">Отправить</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-8">Отзывы участников</h2>
+        <div class="carousel">
+          <div class="carousel-inner" id="carousel-ru">
+            <div class="carousel-item bg-white p-6 rounded-lg shadow-lg text-center">
+              <img src="review1.jpg" alt="Фотография Анны, улыбающейся после курса" class="review-image">
+              <p class="text-lg italic mb-4">"Огромная благодарность Павлу и команде за этот курс! Он помог мне справиться со страхами и найти внутреннюю мотивацию. Теперь я уверенно иду к своим целям!"</p>
+              <p class="font-semibold">Анна, 32 года</p>
+            </div>
+            <div class="carousel-item bg-white p-6 rounded-lg shadow-lg text-center">
+              <img src="review2.jpg" alt="Фотография Игоря, довольного результатами курса" class="review-image">
+              <p class="text-lg italic mb-4">"Спасибо за мощные инструменты боевого НЛП! Я научился распознавать манипуляции и защищать свои интересы. Курс превзошел все ожидания!"</p>
+              <p class="font-semibold">Игорь, 45 лет</p>
+            </div>
+            <div class="carousel-item bg-white p-6 rounded-lg shadow-lg text-center">
+              <img src="review3.jpg" alt="Фотография Марины, вдохновленной работой с зависимостью" class="review-image">
+              <p class="text-lg italic mb-4">"Благодарю за глубокую работу с зависимостью! Этот курс дал мне знания и уверенность, чтобы помогать другим. Это изменило мою жизнь!"</p>
+              <p class="font-semibold">Марина, 28 лет</p>
+            </div>
+          </div>
+          <div class="carousel-nav prev" onclick="moveCarousel('ru', -1)">&#10094;</div>
+          <div class="carousel-nav next" onclick="moveCarousel('ru', 1)">&#10095;</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+      <div class="container mx-auto text-center px-4">
+        <p>&copy; 2025 Наследие НЛП. Все права защищены.</p>
+      </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="modal1" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal1')">&times;</span>
+        <h2 class="text-2xl font-bold mb-4">01. Праведный гнев – перезагрузка</h2>
+        <img src="https://ninarkotikam.com/wp-content/uploads/2025/07/IMG_5230-768x768.jpg" alt="Иллюстрация: человек, преодолевающий внутренние барьеры в окружении света" class="module-image">
+        <p>В этом модуле вы научитесь работать с эмоциями гнева, перезагружать свой внутренний ресурс и освобождаться от накопленных барьеров. Практические техники для самоконтроля и трансформации негативных эмоций в позитивную энергию.</p>
+      </div>
+    </div>
+
+    <div id="modal2" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal2')">&times;</span>
+        <h2 class="text-2xl font-bold mb-4">02. Гений цели и мастер манипуляций</h2>
+        <img src="https://res2.weblium.site/res/656e15d29a2eb3000f9a162d/656f03501cb50d000fc537fa_optimized_1007.webp" alt="Иллюстрация: человек, ставящий цели с визуализацией успеха" class="module-image">
+        <p>Освойте постановку целей по методам НЛП, узнайте о техниках манипуляций для их распознавания и этичного использования. Развивайте навыки влияния на себя и окружающих для достижения успеха.</p>
+      </div>
+    </div>
+
+    <div id="modal3" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal3')">&times;</span>
+        <h2 class="text-2xl font-bold mb-4">03. Профайлинг и эмоциональные ловушки</h2>
+        <img src="https://res2.weblium.site/res/656e15d29a2eb3000f9a162d/656f1c6cc3ab9d000f3b6328_optimized_1011.webp" alt="Иллюстрация: человек, анализирующий поведение с помощью профайлинга" class="module-image">
+        <p>Изучите профайлинг для анализа поведения людей, распознавания эмоциональных ловушек и защиты от них. Практика по выявлению скрытых мотивов и построению здоровых отношений.</p>
+      </div>
+    </div>
+
+    <div id="modal4" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal4')">&times;</span>
+        <h2 class="text-2xl font-bold mb-4">04. Нейрокоучинг и гуру коммуникаций</h2>
+        <img src="https://res2.weblium.site/res/656e15d29a2eb3000f9a162d/656f21dfc3ab9d000f3b6dbd_optimized_1097.webp" alt="Иллюстрация: человек, ведущий коучинговую сессию" class="module-image">
+        <p>Станьте мастером нейрокоучинга: техники для помощи другим в достижении целей. Улучшите коммуникацию, научитесь вести беседы на глубинном уровне и строить доверительные связи.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ukrainian Content -->
+  <div id="content-uk" class="language-content" style="display: none;">
+    <!-- Header -->
+    <header class="hero-bg text-white py-16 relative">
+      <img src="https://res2.weblium.site/res/656e15d29a2eb3000f9a162d/656f023ff0279b000f7b941b_optimized_262.webp" alt="Логотип курсу НЛП" class="logo">
+      <div class="container mx-auto text-center px-4">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Курс НЛП-Практик: Спадщина НЛП</h1>
+        <p class="text-lg md:text-xl mb-6">"Пізнай себе – пізнаєш світ!" Опануй техніки нейролінгвістичного програмування та зміни своє життя.</p>
+        <div class="video-container">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/1rd-dYYKy_8?si=wolqQpFH9C2ZuCi2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <a href="mailto:shalimovruslan1989@gmail.com" class="cta-button text-white py-3 px-6 rounded-lg text-lg font-semibold">Записатися на курс</a>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="py-16 section-bg">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-8">Про курс «Спадщина НЛП»</h2>
+        <p class="text-lg text-center mb-6">«Пізнай себе – пізнаєш світ!» – крилатий вислів давньогрецьких мудреців, актуальний і сьогодні. НЛП – це не лише набір технік, а філософія, змодельована на основі досвіду успішних людей, багато з яких – наші сучасники.</p>
+        <p class="text-lg text-center mb-6">Курс спрямований на глибинну роботу над собою: подолання особистих травм, обмежуючих переконань, страхів і небажаних проявів. Ви зміните мислення, світогляд, отримаєте нові навички та цінності, а також знайдете свою унікальну місію.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+          <div class="text-center">
+            <div class="text-4xl mb-4">🧠</div>
+            <h3 class="text-xl font-semibold">Самопізнання</h3>
+            <p>Робота з особистими травмами та обмежуючими переконаннями.</p>
+          </div>
+          <div class="text-center">
+            <div class="text-4xl mb-4">💡</div>
+            <h3 class="text-xl font-semibold">Навички впливу</h3>
+            <p>Опануєте техніки ефективного впливу на інших.</p>
+          </div>
+          <div class="text-center">
+            <div class="text-4xl mb-4">🤝</div>
+            <h3 class="text-xl font-semibold">Допомога людям</h3>
+            <p>Навчіться проводити психологічні сесії та працювати із залежністю.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modules Section -->
+    <section class="py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-8">Модулі курсу</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="module-card bg-white p-6 rounded-lg shadow-lg" onclick="openModal('modal1-uk')">
+            <img src="https://ninarkotikam.com/wp-content/uploads/2025/07/IMG_5230-768x768.jpg" alt="Ілюстрація: людина, що долає внутрішні бар’єри в оточенні світла" class="module-image">
+            <h3 class="text-xl font-semibold mb-2">01. Праведний гнів – перезавантаження</h3>
+            <p>Робота з емоціями, звільнення від бар’єрів, трансформація негативу в енергію.</p>
+          </div>
+          <div class="module-card bg-white p-6 rounded-lg shadow-lg" onclick="openModal('modal2-uk')">
+            <img src="https://res2.weblium.site/res/656e15d29a2eb3000f9a162d/656f03501cb50d000fc537fa_optimized_1007.webp" alt="Ілюстрація: людина, що ставить цілі з візуалізацією успіху" class="module-image">
+            <h3 class="text-xl font-semibold mb-2">02. Геній мети та майстер маніпуляцій</h3>
+            <p>Постановка цілей, розпізнавання та етичне використання маніпуляцій.</p>
+          </div>
+          <div class="module-card bg-white p-6 rounded-lg shadow-lg" onclick="openModal('modal3-uk')">
+            <img src="https://res2.weblium.site/res/656e15d29a2eb3000f9a162d/656f1c6cc3ab9d000f3b6328_optimized_1011.webp" alt="Ілюстрація: людина, що аналізує поведінку за допомогою профайлінгу" class="module-image">
+            <h3 class="text-xl font-semibold mb-2">03. Профайлінг та емоційні пастки</h3>
+            <p>Аналіз поведінки, захист від маніпуляцій, побудова здорових відносин.</p>
+          </div>
+          <div class="module-card bg-white p-6 rounded-lg shadow-lg" onclick="openModal('modal4-uk')">
+            <img src="https://res2.weblium.site/res/656e15d29a2eb3000f9a162d/656f21dfc3ab9d000f3b6dbd_optimized_1097.webp" alt="Ілюстрація: людина, що проводить коучингову сесію" class="module-image">
+            <h3 class="text-xl font-semibold mb-2">04. Нейрокоучинг та гуру комунікацій</h3>
+            <p>Навички коучингу, ефективна комунікація, побудова довірливих зв’язків.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Directions Section -->
+    <section class="py-16 section-bg">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-8">Напрями курсу</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-white p-6 rounded-lg shadow-lg">
+            <h3 class="text-xl font-semibold mb-2">Управління цілями</h3>
+            <ul class="list-disc pl-5">
+              <li>Створення та усвідомлення цілей</li>
+              <li>Подолання перешкод</li>
+              <li>Посилення стану потоку</li>
+              <li>Пошук ресурсів і візуалізація</li>
+              <li>Вивчення мислення успішних людей</li>
+            </ul>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-lg">
+            <h3 class="text-xl font-semibold mb-2">Взаємодія зі світом</h3>
+            <ul class="list-disc pl-5">
+              <li>Виклик довіри та розуміння потреб</li>
+              <li>Ефективна комунікація</li>
+              <li>Керування розмовами</li>
+              <li>Алгоритми продажів і вплив на системи</li>
+              <li>Інтуїтивне передбачення</li>
+            </ul>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-lg">
+            <h3 class="text-xl font-semibold mb-2">Робота над собою</h3>
+            <ul class="list-disc pl-5">
+              <li>Усвідомлення внутрішніх процесів</li>
+              <li>Подолання страхів і тривог</li>
+              <li>Керування емоціями</li>
+              <li>Створення мотивації</li>
+              <li>Пошук особистої місії</li>
+            </ul>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-lg">
+            <h3 class="text-xl font-semibold mb-2">Бойовий НЛП</h3>
+            <ul class="list-disc pl-5">
+              <li>Протистояння маніпуляціям</li>
+              <li>Робота з соціопатичною частиною особистості</li>
+              <li>Руйнування цілей недоброзичливців</li>
+              <li>Розуміння архетипів та психотипів</li>
+              <li>Використання тіньової енергії</li>
+            </ul>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-lg">
+            <h3 class="text-xl font-semibold mb-2">Робота із залежністю</h3>
+            <ul class="list-disc pl-5">
+              <li>Розуміння механізмів залежності</li>
+              <li>Створення індивідуальних планів для залежних</li>
+              <li>Ведення груп почуттів</li>
+              <li>Робота з ієрархією реабілітаційних центрів</li>
+              <li>Зміщення уваги залежного</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-8">Вартість і тривалість</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+            <h3 class="text-xl font-semibold mb-2">Повний курс</h3>
+            <p class="text-2xl font-bold text-blue-600 mb-4">700 € <span class="line-through text-gray-500">800 €</span></p>
+            <p class="mb-4">Знижка 600 € при оплаті до 01.09.2025</p>
+            <p>Повний доступ до всіх 4 модулів (4 місяці).</p>
+            <a href="mailto:shalimovruslan1989@gmail.com" class="cta-button text-white py-2 px-4 rounded-lg mt-4 inline-block">Оплатити</a>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+            <h3 class="text-xl font-semibold mb-2">Оплата за модулями</h3>
+            <p class="text-2xl font-bold text-blue-600 mb-4">200 € / модуль</p>
+            <p>Гнучка оплата за кожен модуль окремо.</p>
+            <a href="mailto:shalimovruslan1989@gmail.com" class="cta-button text-white py-2 px-4 rounded-lg mt-4 inline-block">Оплатити</a>
+          </div>
+        </div>
+        <p class="text-center mt-6">Початок курсу: 05.09.2025 о 10:00, тільки онлайн.</p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 section-bg">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-8">Записатися на курс</h2>
+        <p class="text-lg text-center mb-6">Зв’яжіться з організатором для запису або уточнення деталей.</p>
+        <div class="text-center">
+          <p class="mb-2"><strong>Організатор:</strong> Руслан Шалімов</p>
+          <p class="mb-2"><strong>Телефон (Telegram, Viber):</strong> <a href="tel:+380936114177">+380 (93) 611-41-77</a></p>
+          <p class="mb-4"><strong>Пошта:</strong> <a href="mailto:shalimovruslan1989@gmail.com">shalimovruslan1989@gmail.com</a></p>
+          <a href="mailto:shalimovruslan1989@gmail.com" class="cta-button text-white py-3 px-6 rounded-lg text-lg font-semibold">Написати організатору</a>
+        </div>
+        <form action="mailto:shalimovruslan1989@gmail.com" method="post" enctype="text/plain" class="mt-8 max-w-md mx-auto">
+          <div class="mb-4">
+            <label for="name" class="block text-sm font-medium text-gray-700">Ім’я</label>
+            <input type="text" id="name" name="name" class="mt-1 p-2 w-full border rounded-md">
+          </div>
+          <div class="mb-4">
+            <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+            <input type="email" id="email" name="email" class="mt-1 p-2 w-full border rounded-md">
+          </div>
+          <div class="mb-4">
+            <label for="message" class="block text-sm font-medium text-gray-700">Повідомлення</label>
+            <textarea id="message" name="message" rows="4" class="mt-1 p-2 w-full border rounded-md"></textarea>
+          </div>
+          <button type="submit" class="cta-button text-white py-3 px-6 rounded-lg text-lg font-semibold w-full">Відправити</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-8">Відгуки учасників</h2>
+        <div class="carousel">
+          <div class="carousel-inner" id="carousel-uk">
+            <div class="carousel-item bg-white p-6 rounded-lg shadow-lg text-center">
+              <img src="review1.jpg" alt="Фотографія Анни, яка посміхається після курсу" class="review-image">
+              <p class="text-lg italic mb-4">"Щира подяка Павлу та команді за цей курс! Він допоміг мені подолати страхи та знайти внутрішню мотивацію. Тепер я впевнено йду до своїх цілей!"</p>
+              <p class="font-semibold">Анна, 32 роки</p>
+            </div>
+            <div class="carousel-item bg-white p-6 rounded-lg shadow-lg text-center">
+              <img src="review2.jpg" alt="Фотографія Ігоря, задоволеного результатами курсу" class="review-image">
+              <p class="text-lg italic mb-4">"Дякую за потужні інструменти бойового НЛП! Я навчився розпізнавати маніпуляції та захищати свої інтереси. Курс перевершив усі очікування!"</p>
+              <p class="font-semibold">Ігор, 45 років</p>
+            </div>
+            <div class="carousel-item bg-white p-6 rounded-lg shadow-lg text-center">
+              <img src="review3.jpg" alt="Фотографія Марини, натхненної роботою із залежністю" class="review-image">
+              <p class="text-lg italic mb-4">"Вдячна за глибоку роботу із залежністю! Цей курс дав мені знання та впевненість, щоб допомагати іншим. Це змінило моє життя!"</p>
+              <p class="font-semibold">Марина, 28 років</p>
+            </div>
+          </div>
+          <div class="carousel-nav prev" onclick="moveCarousel('uk', -1)">&#10094;</div>
+          <div class="carousel-nav next" onclick="moveCarousel('uk', 1)">&#10095;</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+      <div class="container mx-auto text-center px-4">
+        <p>&copy; 2025 Спадщина НЛП. Усі права захищені.</p>
+      </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="modal1-uk" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal1-uk')">&times;</span>
+        <h2 class="text-2xl font-bold mb-4">01. Праведний гнів – перезавантаження</h2>
+        <img src="https://ninarkotikam.com/wp-content/uploads/2025/07/IMG_5230-768x768.jpg" alt="Ілюстрація: людина, що долає внутрішні бар’єри в оточенні світла" class="module-image">
+        <p>У цьому модулі ви навчитеся працювати з емоціями гніву, перезавантажувати свій внутрішній ресурс і звільнятися від накопичених бар’єрів. Практичні техніки для самоконтролю та трансформації негативних емоцій у позитивну енергію.</p>
+      </div>
+    </div>
+
+    <div id="modal2-uk" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal2-uk')">&times;</span>
+        <h2 class="text-2xl font-bold mb-4">02. Геній мети та майстер маніпуляцій</h2>
+        <img src="https://res2.weblium.site/res/656e15d29a2eb3000f9a162d/656f03501cb50d000fc537fa_optimized_1007.webp" alt="Ілюстрація: людина, що ставить цілі з візуалізацією успіху" class="module-image">
+        <p>Опануєте постановку цілей за методами НЛП, дізнаєтеся про техніки маніпуляцій для їх розпізнавання та етичного використання. Розвивайте навички впливу на себе та оточуючих для досягнення успіху.</p>
+      </div>
+    </div>
+
+    <div id="modal3-uk" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal3-uk')">&times;</span>
+        <h2 class="text-2xl font-bold mb-4">03. Профайлінг та емоційні пастки</h2>
+        <img src="https://res2.weblium.site/res/656e15d29a2eb3000f9a162d/656f1c6cc3ab9d000f3b6328_optimized_1011.webp" alt="Ілюстрація: людина, що аналізує поведінку за допомогою профайлінгу" class="module-image">
+        <p>Вивчіть профайлінг для аналізу поведінки людей, розпізнавання емоційних пасток і захисту від них. Практика з виявлення прихованих мотивів і побудови здорових відносин.</p>
+      </div>
+    </div>
+
+    <div id="modal4-uk" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal4-uk')">&times;</span>
+        <h2 class="text-2xl font-bold mb-4">04. Нейрокоучинг та гуру комунікацій</h2>
+        <img src="https://res2.weblium.site/res/656e15d29a2eb3000f9a162d/656f21dfc3ab9d000f3b6dbd_optimized_1097.webp" alt="Ілюстрація: людина, що проводить коучингову сесію" class="module-image">
+        <p>Станьте майстром нейрокоучингу: техніки для допомоги іншим у досягненні цілей. Покращте комунікацію, навчіться вести бесіди на глибинному рівні та будувати довірливі зв’язки.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
